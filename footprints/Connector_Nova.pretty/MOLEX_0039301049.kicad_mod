@@ -1,0 +1,265 @@
+(footprint "MOLEX_0039301049"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Molex Mini-Fit Jr 0039301049 vertical header, 1x4, 4.20 mm. From SnapEDA, pitch corrected to 4.20 mm. Peg holes not checked against the Molex drawing.")
+	(tags "connector")
+	(property "Reference" "REF**"
+		(at -6.3 -6.2 0)
+		(layer "F.SilkS")
+		(uuid "8e06dc11-6021-4e1f-ba64-71c109eac48d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MOLEX_0039301049"
+		(at -6.3 7.8 0)
+		(layer "F.Fab")
+		(uuid "b8ad092e-8005-4211-8e38-6ad7c05fd16c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/0039301049"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4d44bb7-68af-481b-88d4-b728b8b08d6c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c6e0c30a-5c61-46c4-961e-729abf1b80c7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -15.4432 -4.9784)
+		(end -15.4432 6.6802)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "02561148-537a-4b9b-8b82-e8daeed32fd2")
+	)
+	(fp_line
+		(start -15.4432 6.6802)
+		(end -3.5814 6.6802)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aaa31029-67bd-475b-abb3-b4f776779af5")
+	)
+	(fp_line
+		(start -14.0716 -4.9784)
+		(end -15.4432 -4.9784)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fbf622ae-0d6b-4880-b0cb-66bc5de6a6bb")
+	)
+	(fp_line
+		(start -0.635 6.6802)
+		(end 2.8194 6.6802)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "203fe822-e6a4-4e35-90d9-03e2b63bd90b")
+	)
+	(fp_line
+		(start 2.8194 -4.9784)
+		(end -11.1252 -4.9784)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "07a6817e-a2ea-4f13-93b9-a566bba188d3")
+	)
+	(fp_line
+		(start 2.8194 6.6802)
+		(end 2.8194 -4.9784)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "deeecb1a-d822-47d3-b662-19d6cfa1dadd")
+	)
+	(fp_circle
+		(center 3.7084 0)
+		(end 3.9584 0)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "6db14540-1f1d-4ca4-91e8-91bbd75b78e0")
+	)
+	(fp_line
+		(start -15.7 -5.25)
+		(end 4.25 -5.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3a30c4cc-e204-4a16-b6ce-53a96c070bea")
+	)
+	(fp_line
+		(start -15.7 7.4)
+		(end -15.7 -5.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c50d52f1-945b-4ea8-ab5c-fba8f325d5c5")
+	)
+	(fp_line
+		(start 4.25 -5.25)
+		(end 4.25 7.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0e25e613-1819-4dc4-92d4-8cf076767fe2")
+	)
+	(fp_line
+		(start 4.25 7.4)
+		(end -15.7 7.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "221490d4-3597-4132-b2d4-493d494cc173")
+	)
+	(fp_line
+		(start -15.3162 -4.8514)
+		(end 2.6924 -4.8514)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1c20e80f-e993-4b56-a4d2-bd18acd6d512")
+	)
+	(fp_line
+		(start -15.3162 6.5532)
+		(end -15.3162 -4.8514)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2e0610b7-1896-431d-8934-5d06e6f8bd5a")
+	)
+	(fp_line
+		(start 2.6924 -4.8514)
+		(end 2.6924 6.5532)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3a1e070d-8537-4376-90ac-215cf1d5255f")
+	)
+	(fp_line
+		(start 2.6924 6.5532)
+		(end -15.3162 6.5532)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ad2d6a52-ee3f-4f10-aabf-742d4bc71761")
+	)
+	(pad "" np_thru_hole circle
+		(at -12.6 -3.8608)
+		(size 3.05 3.05)
+		(drill 3.05)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a8c50110-afda-47c3-bcd0-33224a372a85")
+	)
+	(pad "" np_thru_hole circle
+		(at -2.1082 5.5626)
+		(size 3.05 3.05)
+		(drill 3.05)
+		(layers "*.Cu" "*.Mask")
+		(uuid "e2553a4d-6353-44aa-ad57-ada047b808a8")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.96 1.96)
+		(drill 1.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "806067a8-c788-4947-8f18-aa3dc8a19e5c")
+	)
+	(pad "2" thru_hole circle
+		(at -4.2 0)
+		(size 1.96 1.96)
+		(drill 1.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "64a2785c-e4a9-47e9-a867-a5d6c7f7123e")
+	)
+	(pad "3" thru_hole circle
+		(at -8.4 0)
+		(size 1.96 1.96)
+		(drill 1.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b99009a5-2fd7-4fa1-afa2-3d17275ccda4")
+	)
+	(pad "4" thru_hole circle
+		(at -12.6 0)
+		(size 1.96 1.96)
+		(drill 1.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "34715ef9-3ac6-47bf-a75d-7f6e7aeaa2ed")
+	)
+	(embedded_fonts no)
+	(model "../../3dmodels/Connector_Nova.3dshapes/0039301049.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

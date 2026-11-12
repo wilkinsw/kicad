@@ -1,0 +1,241 @@
+(footprint "KEYSTONE_7774"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Keystone 7774 4-40 snap-in PC screw terminal. From SnapEDA, all four legs named pad 1.")
+	(property "Reference" "REF**"
+		(at -2.975 -5.7375 0)
+		(layer "F.SilkS")
+		(uuid "fe7544df-96d7-46e2-9122-0229d7b4b93f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KEYSTONE_7774"
+		(at 2.105 5.7375 0)
+		(layer "F.Fab")
+		(uuid "f00991c1-84fb-4ed4-8866-f9abe3469227")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/7774_Keystone_Electronics.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a29b677c-75dc-4683-9ca5-48692cce077c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4960831-50d4-4747-96d1-635706d3d60c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.9 -3.175)
+		(end -5.9 3.175)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4f5c0cbd-e2b2-459a-83b9-7637638c2756")
+	)
+	(fp_line
+		(start -5.9 3.175)
+		(end -4.3525 3.175)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e9e443fd-e053-4512-931f-efb3ffaab44b")
+	)
+	(fp_line
+		(start -4.3525 -3.175)
+		(end -5.9 -3.175)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7d797a23-828d-4247-a859-932e2238b009")
+	)
+	(fp_line
+		(start -1.0875 -3.175)
+		(end 1.0875 -3.175)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0ecd3a50-c879-4dd6-bb4f-521304a3afec")
+	)
+	(fp_line
+		(start -1.0875 3.175)
+		(end 1.0875 3.175)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3d35d904-49ba-4b0d-b3ed-ff491e9925f8")
+	)
+	(fp_line
+		(start 2.99 -0.9075)
+		(end 2.99 0.9075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1abb565d-a940-47e0-9054-222d807d74e8")
+	)
+	(fp_line
+		(start -6.15 -4.1025)
+		(end -6.15 4.1025)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "93bcf250-b2f8-4e7c-b4b7-b044d7a853c0")
+	)
+	(fp_line
+		(start -6.15 4.1025)
+		(end 4.2825 4.1025)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2a0e7872-9e24-4d90-9e63-e055e97333c3")
+	)
+	(fp_line
+		(start 4.2825 -4.1025)
+		(end -6.15 -4.1025)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "809c71ac-9fa0-4172-949e-6ae01ce22d1c")
+	)
+	(fp_line
+		(start 4.2825 4.1025)
+		(end 4.2825 -4.1025)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f27d9005-a6ae-4698-b4b6-49f40b3abe9f")
+	)
+	(fp_line
+		(start -5.9 -3.175)
+		(end -5.9 3.175)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f60329c6-a016-45b4-a6e2-efd8e906ba8c")
+	)
+	(fp_line
+		(start -5.9 3.175)
+		(end 2.99 3.175)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f3e9682d-6134-4c69-a524-eb62b71e33c0")
+	)
+	(fp_line
+		(start 2.99 -3.175)
+		(end -5.9 -3.175)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bd992b04-04fb-4b06-a8fe-0baf5bfaff19")
+	)
+	(fp_line
+		(start 2.99 3.175)
+		(end 2.99 -3.175)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6f195644-6c2f-452a-acbd-e3d2bf1ef9b5")
+	)
+	(pad "1" thru_hole circle
+		(at -2.72 -2.54)
+		(size 2.625 2.625)
+		(drill 1.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "31569b54-4f2e-4434-a37b-009dd606f72b")
+	)
+	(pad "1" thru_hole circle
+		(at -2.72 2.54)
+		(size 2.625 2.625)
+		(drill 1.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "b5097489-1ee3-4586-85cf-3df103c5fd9c")
+	)
+	(pad "1" thru_hole circle
+		(at 2.72 -2.54)
+		(size 2.625 2.625)
+		(drill 1.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "18af0b2a-3bb6-4f93-b1ff-8af30907bba4")
+	)
+	(pad "1" thru_hole circle
+		(at 2.72 2.54)
+		(size 2.625 2.625)
+		(drill 1.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "43b8df42-8912-4510-9772-20129637c22d")
+	)
+	(embedded_fonts no)
+	(model "../../3dmodels/Connector_Nova.3dshapes/7774.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

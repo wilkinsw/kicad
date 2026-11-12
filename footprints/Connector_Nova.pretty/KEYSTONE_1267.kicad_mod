@@ -1,0 +1,214 @@
+(footprint "KEYSTONE_1267"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Keystone 1267 0.110 in PC quick-fit tab, 0.020 in brass. From SnapEDA, checked against Keystone drawing 1267 rev D.")
+	(property "Reference" "REF**"
+		(at 0.635 -2.54 0)
+		(layer "F.SilkS")
+		(uuid "b379bfb7-53e9-45a9-ba5b-e1fde82c2de4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KEYSTONE_1267"
+		(at 5.715 1.905 0)
+		(layer "F.Fab")
+		(uuid "3760ef2d-ef11-4c52-998c-67cb3d6da229")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1267_Keystone.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a64ef1dc-436d-43b1-b2e5-1bcc579385d9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c7cf7cc-1bb5-45eb-98a4-7abab9a3b11b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.98 -0.25)
+		(end -1.91 -0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0ef1f200-56f3-4b92-8f64-57499c8d6c0b")
+	)
+	(fp_line
+		(start -1.98 0.25)
+		(end -1.98 -0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4b1d0294-2da1-4a8d-af7d-9b21de46d461")
+	)
+	(fp_line
+		(start -1.91 0.25)
+		(end -1.98 0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "63b6c408-c0d0-4003-a368-3c6dc40ab316")
+	)
+	(fp_line
+		(start 1.91 -0.25)
+		(end 1.98 -0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b1763dfc-7fbb-4d5c-a825-b2f9c2534ee0")
+	)
+	(fp_line
+		(start 1.98 -0.25)
+		(end 1.98 0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4f9c7c8d-1582-4efd-a94a-2f46c5c0d254")
+	)
+	(fp_line
+		(start 1.98 0.25)
+		(end 1.91 0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "997e721d-e433-4881-b433-cd655d800d49")
+	)
+	(fp_line
+		(start -2.23 -1.1275)
+		(end 2.23 -1.1275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2cf49aa0-f4e3-415f-a4f7-e25bf3c3d04c")
+	)
+	(fp_line
+		(start -2.23 1.1275)
+		(end -2.23 -1.1275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "887a3ef8-4a47-435f-8edc-e953917c7d36")
+	)
+	(fp_line
+		(start 2.23 -1.1275)
+		(end 2.23 1.1275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5a2bb620-e391-4939-9f5a-9692b5dd0d10")
+	)
+	(fp_line
+		(start 2.23 1.1275)
+		(end -2.23 1.1275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bb68d129-a439-4a8d-a9a5-abdcf5d668b1")
+	)
+	(fp_line
+		(start -1.98 -0.25)
+		(end 1.98 -0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d0a6ec24-e2e5-40b0-928f-5df423ff3cc6")
+	)
+	(fp_line
+		(start -1.98 0.25)
+		(end -1.98 -0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "31a553ba-2ea1-463d-946b-2f52936fae90")
+	)
+	(fp_line
+		(start 1.98 -0.25)
+		(end 1.98 0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ccc43335-06e2-4e4c-893c-5ee4d35bb92f")
+	)
+	(fp_line
+		(start 1.98 0.25)
+		(end -1.98 0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d14e8c5c-a65b-422c-a2a4-925299caa395")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.755 1.755)
+		(drill 1.17)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "a79922bc-a409-4832-b004-84aa37f1b0f1")
+	)
+	(embedded_fonts no)
+	(model "../../3dmodels/Connector_Nova.3dshapes/1267.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

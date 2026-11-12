@@ -1,0 +1,192 @@
+(footprint "ANDERSON_PP15-45_1335G1_1x02"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Anderson Powerpole PP15/45 pair (1327 + 1327G6 housings) with two 1335G1 vertical PCB contacts, 7.9 mm apart per Anderson drawing B02021S sheet 2. Contact pad from SnapEDA.")
+	(property "Reference" "REF**"
+		(at -0.325 -4.135 0)
+		(layer "F.SilkS")
+		(uuid "ed96d75d-75d3-4a84-8fc8-8a860c9e6fdf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ANDERSON_PP15-45_1335G1_1x02"
+		(at 2.85 6.635 0)
+		(layer "F.Fab")
+		(uuid "bf120f5d-9761-4151-b2cc-4e071aebfe32")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1335G1_Anderson_Power_Products-_Inc.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ce2cd045-37b7-485e-a59b-c7d4c57f567f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "13ef4956-33f6-4b2e-93f8-955ca75527b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.07 -4.07)
+		(end 11.97 -4.07)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5ff1c319-288f-4fb7-96f4-2ca65ffef05a")
+	)
+	(fp_line
+		(start -4.07 4.07)
+		(end -4.07 -4.07)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eebae436-a7bc-4284-8578-41535cc4b945")
+	)
+	(fp_line
+		(start 11.97 -4.07)
+		(end 11.97 4.07)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dfdac2f1-312b-43b0-a3e0-8fdb4d41ed90")
+	)
+	(fp_line
+		(start 11.97 4.07)
+		(end -4.07 4.07)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1e861c65-c802-4e83-b8d7-9c2bc5fbe9cb")
+	)
+	(fp_line
+		(start -4.35 -4.35)
+		(end 12.25 -4.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "371db758-68ed-43c2-a081-5850673e62fa")
+	)
+	(fp_line
+		(start -4.35 4.35)
+		(end -4.35 -4.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0443a7d4-e272-4dae-aae3-db5ad54e95b9")
+	)
+	(fp_line
+		(start 12.25 -4.35)
+		(end 12.25 4.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f01a36a4-113f-4c74-bbca-a263c4da0367")
+	)
+	(fp_line
+		(start 12.25 4.35)
+		(end -4.35 4.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "37eacb77-05e4-4b6f-a180-2969d937a28d")
+	)
+	(fp_line
+		(start -3.95 -3.95)
+		(end 11.85 -3.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8444b642-11f0-4721-9077-cc5e0e440bdb")
+	)
+	(fp_line
+		(start -3.95 3.95)
+		(end -3.95 -3.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "40429189-663f-4f17-a7c8-98215b480be3")
+	)
+	(fp_line
+		(start 11.85 -3.95)
+		(end 11.85 3.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4ddfb956-8e72-4d7b-96d7-03df834f8a36")
+	)
+	(fp_line
+		(start 11.85 3.95)
+		(end -3.95 3.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bedd54d2-4e9b-41d2-977a-24b1832886ca")
+	)
+	(pad "1" thru_hole oval
+		(at 0 0)
+		(size 6.54 3.27)
+		(drill oval 5.23 1.27)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "bb4a137e-2e04-4f86-b9b2-3cd6f0e6a628")
+	)
+	(pad "2" thru_hole oval
+		(at 7.9 0)
+		(size 6.54 3.27)
+		(drill oval 5.23 1.27)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "c1460a37-0d16-46f0-b3cf-2d7ab6a94501")
+	)
+	(embedded_fonts no)
+)
