@@ -184,6 +184,17 @@
 			)
 		)
 	)
+	(fp_rect
+		(start -3.45 -2.6)
+		(end 11.85 9.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "bd2c97e1-d5b3-413d-9467-453098e49e6c")
+	)
 	(pad "1" thru_hole circle
 		(at 0 0)
 		(size 1.9558 1.9558)
