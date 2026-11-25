@@ -297,4 +297,15 @@
 		(remove_unused_layers no)
 		(uuid "ff0f6eea-35dd-4c6f-8f4c-55e28ed87cf6")
 	)
+	(model "../../3dmodels/Connector_Nova.3dshapes/DBO5W5S300H40LF.step"
+		(offset
+			(xyz 0 0 6.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
