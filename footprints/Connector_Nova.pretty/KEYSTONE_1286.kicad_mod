@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Keystone 1286 0.205 in PC quick-fit tab. From SnapEDA, both tails named pad 1.")
+	(descr "Keystone 1286 0.205 in PC quick-fit tab. From SnapEDA, both tails named pad 1. Holes are 1.4 mm, not the 1.17 mm press fit of the catalog.")
 	(property "Reference" "REF**"
 		(at 0 -2.54 0)
 		(layer "F.SilkS")
@@ -152,8 +152,8 @@
 	)
 	(pad "1" thru_hole circle
 		(at -2.54 0)
-		(size 1.755 1.755)
-		(drill 1.17)
+		(size 1.8 1.8)
+		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
@@ -161,8 +161,8 @@
 	)
 	(pad "1" thru_hole circle
 		(at 2.54 0)
-		(size 1.755 1.755)
-		(drill 1.17)
+		(size 1.8 1.8)
+		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)

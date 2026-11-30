@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Keystone 1267 0.110 in PC quick-fit tab, 0.020 in brass. From SnapEDA, checked against Keystone drawing 1267 rev D.")
+	(descr "Keystone 1267 0.110 in PC quick-fit tab, 0.020 in brass. From SnapEDA, checked against Keystone drawing 1267 rev D. Hole is 1.4 mm, not the 1.17 mm press fit of the catalog.")
 	(property "Reference" "REF**"
 		(at 0.635 -2.54 0)
 		(layer "F.SilkS")
@@ -192,8 +192,8 @@
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
-		(size 1.755 1.755)
-		(drill 1.17)
+		(size 1.8 1.8)
+		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
