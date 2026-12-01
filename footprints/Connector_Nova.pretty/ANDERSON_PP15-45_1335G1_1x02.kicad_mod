@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Anderson Powerpole PP15/45 pair (1327 + 1327G6 housings) with two 1335G1 vertical PCB contacts, 7.9 mm apart per Anderson drawing B02021S sheet 2. Contact pad from SnapEDA.")
+	(descr "Anderson Powerpole PP15/45 pair (1327 + 1327G6 housings) with two 1335G1 vertical PCB contacts, 7.9 mm apart per Anderson drawing B02021S sheet 2. Contact pad from SnapEDA. The tail is 2.8 mm from one housing face and 5.1 mm from the other, so the outline is not centered on the slots: put the housings on with the 5.1 mm side at negative y.")
 	(property "Reference" "REF**"
 		(at -0.325 -4.135 0)
 		(layer "F.SilkS")
@@ -51,8 +51,8 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -4.07 -4.07)
-		(end 11.97 -4.07)
+		(start -4.07 -5.22)
+		(end 11.97 -5.22)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(uuid "5ff1c319-288f-4fb7-96f4-2ca65ffef05a")
 	)
 	(fp_line
-		(start -4.07 4.07)
-		(end -4.07 -4.07)
+		(start -4.07 2.92)
+		(end -4.07 -5.22)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -71,8 +71,8 @@
 		(uuid "eebae436-a7bc-4284-8578-41535cc4b945")
 	)
 	(fp_line
-		(start 11.97 -4.07)
-		(end 11.97 4.07)
+		(start 11.97 -5.22)
+		(end 11.97 2.92)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -81,8 +81,8 @@
 		(uuid "dfdac2f1-312b-43b0-a3e0-8fdb4d41ed90")
 	)
 	(fp_line
-		(start 11.97 4.07)
-		(end -4.07 4.07)
+		(start 11.97 2.92)
+		(end -4.07 2.92)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -91,8 +91,8 @@
 		(uuid "1e861c65-c802-4e83-b8d7-9c2bc5fbe9cb")
 	)
 	(fp_line
-		(start -4.35 -4.35)
-		(end 12.25 -4.35)
+		(start -4.35 -5.5)
+		(end 12.25 -5.5)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -101,8 +101,8 @@
 		(uuid "371db758-68ed-43c2-a081-5850673e62fa")
 	)
 	(fp_line
-		(start -4.35 4.35)
-		(end -4.35 -4.35)
+		(start -4.35 3.2)
+		(end -4.35 -5.5)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -111,8 +111,8 @@
 		(uuid "0443a7d4-e272-4dae-aae3-db5ad54e95b9")
 	)
 	(fp_line
-		(start 12.25 -4.35)
-		(end 12.25 4.35)
+		(start 12.25 -5.5)
+		(end 12.25 3.2)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -121,8 +121,8 @@
 		(uuid "f01a36a4-113f-4c74-bbca-a263c4da0367")
 	)
 	(fp_line
-		(start 12.25 4.35)
-		(end -4.35 4.35)
+		(start 12.25 3.2)
+		(end -4.35 3.2)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -131,8 +131,8 @@
 		(uuid "37eacb77-05e4-4b6f-a180-2969d937a28d")
 	)
 	(fp_line
-		(start -3.95 -3.95)
-		(end 11.85 -3.95)
+		(start -3.95 -5.1)
+		(end 11.85 -5.1)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -141,8 +141,8 @@
 		(uuid "8444b642-11f0-4721-9077-cc5e0e440bdb")
 	)
 	(fp_line
-		(start -3.95 3.95)
-		(end -3.95 -3.95)
+		(start -3.95 2.8)
+		(end -3.95 -5.1)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -151,8 +151,8 @@
 		(uuid "40429189-663f-4f17-a7c8-98215b480be3")
 	)
 	(fp_line
-		(start 11.85 -3.95)
-		(end 11.85 3.95)
+		(start 11.85 -5.1)
+		(end 11.85 2.8)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -161,8 +161,8 @@
 		(uuid "4ddfb956-8e72-4d7b-96d7-03df834f8a36")
 	)
 	(fp_line
-		(start 11.85 3.95)
-		(end -3.95 3.95)
+		(start 11.85 2.8)
+		(end -3.95 2.8)
 		(stroke
 			(width 0.1)
 			(type solid)
